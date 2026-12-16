@@ -1,0 +1,10 @@
+.env*
+*.session*
+*.sqlite*
+dialogs.json
+tg_api.json
+*.csv
+Yarbit-*.json
+__pycache__/
+node_modules/
+.DS_Store
